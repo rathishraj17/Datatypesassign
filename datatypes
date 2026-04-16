@@ -1,0 +1,31 @@
+1. Join 2 Strings, store it in a variable and then display the result
+
+public class JoinStrings {
+    public static void main(String[] args) {
+
+        String str1 = "Hello";
+        String str2 = "World";
+
+        String result = str1 + " " + str2;
+
+        System.out.println(result);
+    }
+}
+
+2. Access 2 static variables and perform multiplication operation
+
+public class StaticMultiplication {
+
+    // Static variables
+    static int a = 10;
+    static int b = 5;
+
+    public static void main(String[] args) {
+
+        // Multiply static variables
+        int result = a * b;
+
+        // Display result
+        System.out.println("Multiplication: " + result);
+    }
+}
